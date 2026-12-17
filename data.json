@@ -118,5 +118,10 @@
     "time": "2026-12-17 08:48:33",
     "temperature": 28.8,
     "humidity": 51
+  },
+  {
+    "time": "2026-12-17 08:49:33",
+    "temperature": 28,
+    "humidity": 50
   }
 ]
