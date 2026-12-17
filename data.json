@@ -1,10 +1,5 @@
 [
   {
-    "time": "2026-12-17 09:16:34",
-    "temperature": 29.1,
-    "humidity": 56
-  },
-  {
     "time": "2026-12-17 09:17:34",
     "temperature": 29.4,
     "humidity": 55
@@ -148,5 +143,10 @@
     "time": "2026-12-17 10:54:19",
     "temperature": 30.5,
     "humidity": 42
+  },
+  {
+    "time": "2026-12-17 10:55:14",
+    "temperature": 30.4,
+    "humidity": 44
   }
 ]
